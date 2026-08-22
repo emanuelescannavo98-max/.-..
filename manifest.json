@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "POTENZIALE",
+  "short_name": "POTENZIALE",
+  "description": "Il tuo sistema personale per task, obiettivi, progressi ed economia.",
+  "lang": "it-IT",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "orientation": "portrait-primary",
+  "background_color": "#f4f5f7",
+  "theme_color": "#303a49",
+  "prefer_related_applications": false,
+  "categories": ["productivity", "lifestyle", "finance"],
+  "icons": [
+    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}
+  ]
+}
